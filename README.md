@@ -14,3 +14,23 @@ Zero-Playwright Apify Pay-Per-Event & Model Context Protocol (MCP) server auditi
 5. **Relational Foreign-Key Integrity**: Scans child export sample records against parent tenant/user IDs to catch orphaned export rows (`DA_ORPHAN_EXPORT_FOREIGN_KEY`).
 
 Disclaimer: Engineering & technical readiness self-check only; does not constitute European Union legal counsel. Full local tool suite: <https://tryouraitools.com/kit/>.
+
+## Quick Install (`Claude Desktop / Cursor mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "eu-data-act-portability-mcp": {
+      "command": "node",
+      "args": ["src/main.mjs", "--mcp-stdio"],
+      "cwd": "/path/to/eu-data-act-portability-mcp"
+    }
+  }
+}
+```
+
+## Verify Locally
+
+```bash
+npm test
+```
