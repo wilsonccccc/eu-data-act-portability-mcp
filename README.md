@@ -1,5 +1,9 @@
 # EU Data Act (Jan 12, 2027) Cloud Switching & JSON Portability Linter (MCP Server)
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/xiaomo945/eu-data-act-portability-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xiaomo945/eu-data-act-portability-mcp)
+
+> 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/eu-data-act-portability-mcp](https://glama.ai/mcp/servers/xiaomo945/eu-data-act-portability-mcp).
+
 > - 🧰 **Local Stdio MCP & All-Access Compliance Kit (`TryOurAITools` Track B)**: [`Complete /kit/`](https://tryouraitools.com/kit/) · [`BP1 All-Access Bundle ($149)`](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG)
 > - ⚡ **Run Local MCP Server (`stdio`)**: `git clone https://github.com/xiaomo945/eu-data-act-portability-mcp && cd eu-data-act-portability-mcp && node src/main.mjs --mcp-stdio` (`data-act-export-lint`, `portability-schema-check`)
 
