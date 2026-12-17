@@ -1,0 +1,21 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "currency": "USD",
+  "events": {
+    "actor-start": {
+      "eventTitle": "Actor run or MCP session startup",
+      "eventDescription": "Charged once per Actor execution or MCP server initialization.",
+      "eventPriceUsd": 0.0005
+    },
+    "data-act-export-lint": {
+      "eventTitle": "EU Data Act Switching Fee & OpenAPI Export Audit",
+      "eventDescription": "Checks zero switching fee compliance (Jan 12, 2027 rule), open machine-readable formats & bulk pagination cursors.",
+      "eventPriceUsd": 0.004
+    },
+    "portability-schema-check": {
+      "eventTitle": "Export Schema, UTC & Foreign-Key Portability Check",
+      "eventDescription": "Verifies self-describing schema attachment, UTF-8 encoding, ISO-8601 UTC timestamps & zero orphan foreign keys.",
+      "eventPriceUsd": 0.004
+    }
+  }
+}

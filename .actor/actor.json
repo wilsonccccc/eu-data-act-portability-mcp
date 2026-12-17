@@ -1,0 +1,30 @@
+{
+  "actorSpecification": 1,
+  "name": "eu-data-act-portability-mcp",
+  "title": "EU Data Act (Jan 12, 2027) Cloud Switching & JSON Portability Linter (MCP Server)",
+  "description": "Zero-Playwright Apify Pay-Per-Event & MCP Server checking EU Data Act readiness (Jan 12, 2027 mandatory zero switching charges, OpenAPI pagination & open JSON/CSV/Parquet formats, self-describing schemas, UTC ISO timestamps, and orphan relational foreign keys).",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "payPerEvent": "./pay_per_event.json",
+  "mcpReady": true,
+  "defaultRunOptions": {
+    "memoryMbytes": 512,
+    "timeoutSecs": 180
+  },
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "EU Data Act Cloud Portability Audit Results",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": ["mode", "verdict", "readinessScore", "zeroSwitchingFeeCompliant", "findings"]
+          }
+        }
+      }
+    }
+  }
+}

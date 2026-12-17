@@ -1,0 +1,31 @@
+{
+  "name": "eu-data-act-portability-mcp",
+  "version": "1.0.0",
+  "description": "Zero-Playwright Apify Pay-Per-Event & MCP Server linting EU Data Act (Jan 12, 2027) cloud switching fees, OpenAPI bulk export pagination, open machine-readable formats, and relational schema portability.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://tryouraitools.com/kit/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/eu-data-act-portability-mcp.git"
+  },
+  "scripts": {
+    "test": "node --test tests/test_actor.mjs",
+    "start": "node src/main.mjs",
+    "start:mcp-stdio": "node src/main.mjs --mcp-stdio"
+  },
+  "optionalDependencies": {
+    "apify": "^3.2.6"
+  },
+  "keywords": [
+    "eu data act",
+    "cloud switching",
+    "data portability",
+    "openapi linter",
+    "saas compliance",
+    "regtech mcp"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

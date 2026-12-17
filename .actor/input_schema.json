@@ -1,0 +1,54 @@
+{
+  "title": "EU Data Act Portability Linter Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Audit Mode",
+      "type": "string",
+      "editor": "select",
+      "description": "Run OpenAPI export endpoint audit, JSON/CSV portability schema audit, or batch_all.",
+      "enum": ["data-act-export-lint", "portability-schema-check", "batch_all"],
+      "default": "batch_all"
+    },
+    "switchingFeeUsd": {
+      "title": "Stated Cloud Exit / Switching Fee (USD)",
+      "type": "number",
+      "editor": "number",
+      "description": "Contractual switching / egress export fee (must be 0 on or after Jan 12, 2027 under EU Data Act).",
+      "default": 0
+    },
+    "openApiRaw": {
+      "title": "Export Endpoint OpenAPI YAML/JSON Snippet",
+      "type": "string",
+      "editor": "textarea",
+      "description": "OpenAPI spec describing data export / portability routes and pagination parameters.",
+      "default": "openapi: 3.0.3\npaths:\n  /v1/export:\n    get:\n      parameters:\n        - name: cursor\n          in: query\n        - name: limit\n          in: query\n"
+    },
+    "exportSampleManifest": {
+      "title": "Export Package Metadata Manifest",
+      "type": "object",
+      "editor": "json",
+      "description": "Object containing format (json/csv/parquet), includesSchema, paginationCursor, encoding, timestampsUtc, maxExportMb.",
+      "default": {
+        "format": "json",
+        "includesSchema": true,
+        "paginationCursor": true,
+        "encoding": "UTF-8",
+        "timestampsUtc": true,
+        "maxExportMb": 500
+      }
+    },
+    "sampleRecords": {
+      "title": "Sample Parent & Child Export Records (Optional FK Check)",
+      "type": "object",
+      "editor": "json",
+      "description": "Optional { parentIds: [...], childRecords: [{ id, parentId, createdAt }] } to verify referential integrity & UTC timestamps.",
+      "default": {
+        "parentIds": ["tenant_01"],
+        "childRecords": [{ "id": "rec_1", "parentId": "tenant_01", "createdAt": "2027-01-12T00:00:00Z" }]
+      }
+    }
+  },
+  "required": []
+}

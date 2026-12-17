@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "EU Data Act Portability Audit Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "EU Data Act Audit Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
