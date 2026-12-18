@@ -1,5 +1,7 @@
 # EU Data Act (Jan 12, 2027) Cloud Switching & JSON Portability Linter (MCP Server)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xiaomo945-eu-data-act-portability-mcp-f4dc09b9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xiaomo945-eu-data-act-portability-mcp-f4dc09b9)
+
 [![Glama MCP Server](https://glama.ai/mcp/servers/xiaomo945/eu-data-act-portability-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xiaomo945/eu-data-act-portability-mcp)
 
 > 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/eu-data-act-portability-mcp](https://glama.ai/mcp/servers/xiaomo945/eu-data-act-portability-mcp).
